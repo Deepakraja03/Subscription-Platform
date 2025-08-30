@@ -1,0 +1,13 @@
+[package]
+name = "flexfuse"
+version = "1.0.0"
+authors = []
+
+[addresses]
+flexfuse_addr = '0xc1f34c1234be6353e7584831f760917f7c7eec53228e927534e983759633800d'
+[dev-addresses]
+
+[dependencies]
+AptosFramework = {git = "https://github.com/aptos-labs/aptos-framework.git",rev = "mainnet",subdir = "aptos-framework"}
+
+[dev-dependencies ]
